@@ -1,7 +1,7 @@
 
 import type { Request, Response } from "express";
 import Livro from "../models/Livro.js";
-import type { ILivroRepository, LivroDTO, FiltroLivroDTO } from "../../repositories/ILivroRepository.js";
+import type { ILivroRepository, LivroDTO, FiltroLivroDTO } from "../repositories/ILivroRepository.js";
 
 class LivroController {
 
