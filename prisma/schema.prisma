@@ -25,5 +25,15 @@ model Livro {
   sku           String @unique
   cover         String @default("https://placehold.co/300x450?texto=No+Cover")
 }
+
+model User {
+  id            String @id @default(uuid())
+  name          String
+  email         String @unique
+  password      String
+  createAt      DateTime @default(now())
+
+  @@map("users")
+}
   
 
