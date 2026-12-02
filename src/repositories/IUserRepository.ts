@@ -1,7 +1,7 @@
 export interface  createUserDTO {
     nome: string;
     email: string;
-    senha: string;
+    password: string;
 }
 
 export interface UserData {
