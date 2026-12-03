@@ -9,7 +9,7 @@ export interface UserData {
     nome: string;
     email: string;
     password: string;
-    createdAt: Date;
+    creatdAt: Date;
 }
 
 export interface IUserRepository {
