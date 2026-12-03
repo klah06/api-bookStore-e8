@@ -23,10 +23,10 @@
             });
 
             }
- 
+
             
             app.listen(porta, () => {
-            console.log("Servidor em execução na porta ${porta} utilizando [$ {dbType.toUpperCase()}]...");
+            console.log(`Servidor em execução na porta ${porta} utilizando [${dbType.toUpperCase()}]...`);
             });
         } catch (erro) {
         console.error("Falha ao inicializar o servidor ou banco de dados:", erro);
